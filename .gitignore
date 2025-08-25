@@ -17,6 +17,7 @@ Debug/
 Release/
 Setup1/
 
+
 # Packages (NuGet)
 packages/
 *.nupkg
