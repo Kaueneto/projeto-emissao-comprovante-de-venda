@@ -15,6 +15,7 @@ bin/
 obj/
 Debug/
 Release/
+Setup1/
 
 # Packages (NuGet)
 packages/
