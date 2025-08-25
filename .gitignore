@@ -1,0 +1,52 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+
+*.Report1.rdlc
+*.Report2.rdlc
+*.GSGS_TemporaryKey.pfx
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# Packages (NuGet)
+packages/
+*.nupkg
+*.snupkg
+
+# SQL Server Types (gerados)
+sqlServerTypes/
+Humanizer/
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Backups do Visual Studio
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp_proj
+*.vspscc
+*.vssscc
